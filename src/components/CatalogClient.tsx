@@ -134,7 +134,7 @@ export default function CatalogClient() {
             />
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-wider text-[#9BE526]">
-                Katalog Jersey
+                Football Kit Catalog
               </p>
               <p className="text-xs text-slate-400">
                 {filteredJerseys.length} dari {JERSEYS.length} item tersedia
