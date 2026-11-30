@@ -26,6 +26,7 @@ export default function CatalogClient() {
   const [priceFilter, setPriceFilter] = useState("all");
   const [sortBy, setSortBy] = useState<"default" | "price-asc" | "price-desc">("default");
   const [selectedSizes, setSelectedSizes] = useState<Record<number, string>>({});
+  const [brokenImages, setBrokenImages] = useState<Record<number, boolean>>({});
   const [cart, setCart] = useState<CartItem[]>([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
 
@@ -231,12 +232,40 @@ export default function CatalogClient() {
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
                   {items.map((item) => {
                     const currentSize = selectedSizes[item.id] || "L";
+                    const hasValidImage = Boolean(item.image) && !brokenImages[item.id];
+
                     return (
                       <div
                         key={item.id}
-                        className="flex flex-col justify-between rounded-2xl border border-[#122a5c] bg-[#0c101b] p-4 shadow-sm transition hover:border-[#9BE526]/70"
+                        className="group flex flex-col justify-between rounded-2xl border border-[#122a5c] bg-[#0c101b] p-4 shadow-sm transition hover:border-[#9BE526]/70"
                       >
                         <div>
+                          <div className="relative mb-3 aspect-square w-full overflow-hidden rounded-xl border border-[#14377a]/60 bg-[#080b12]">
+                            {hasValidImage ? (
+                              <img
+                                src={item.image}
+                                alt={item.name}
+                                loading="lazy"
+                                onError={() =>
+                                  setBrokenImages((prev) => ({
+                                    ...prev,
+                                    [item.id]: true,
+                                  }))
+                                }
+                                className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
+                              />
+                            ) : (
+                              <div className="flex h-full w-full flex-col items-center justify-center p-3 text-center">
+                                <span className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">
+                                  {item.club}
+                                </span>
+                                <span className="mt-1 text-xs font-bold text-slate-400">
+                                  {item.name}
+                                </span>
+                              </div>
+                            )}
+                          </div>
+
                           <span className="inline-block rounded-md bg-[#0A2E73]/80 px-2 py-0.5 text-[11px] font-semibold text-blue-200">
                             {item.club}
                           </span>
