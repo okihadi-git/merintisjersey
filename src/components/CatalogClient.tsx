@@ -9,7 +9,7 @@ interface CartItem {
   qty: number;
 }
 
-const WHATSAPP_NUMBER = "6281234567890"; // Ganti dengan nomor WA kamu (format 62...)
+const WHATSAPP_NUMBER = "62881082252979";
 const SIZES = ["S", "M", "L", "XL"];
 
 function formatRupiah(thousandValue: number): string {
@@ -153,7 +153,7 @@ export default function CatalogClient() {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Cari klub atau jersey (mis. MU, Como, Barca)..."
-              className="sm:col-span-2 rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm outline-none focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100"
+              className="rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm outline-none focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100 sm:col-span-2"
             />
 
             <select
@@ -169,7 +169,7 @@ export default function CatalogClient() {
 
             <select
               value={sortBy}
-              onChange={(e) => setSortBy(e.target.value as any)}
+              onChange={(e) => setSortBy(e.target.value as "default" | "price-asc" | "price-desc")}
               className="rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-emerald-600"
             >
               <option value="default">Urutkan: Liga & Klub</option>
@@ -344,7 +344,7 @@ export default function CatalogClient() {
             </div>
 
             {cart.length > 0 && (
-              <div className="border-t border-slate-200 bg-slate-50 p-5 space-y-3">
+              <div className="space-y-3 border-t border-slate-200 bg-slate-50 p-5">
                 <div className="flex items-center justify-between text-sm">
                   <span className="text-slate-600">Total Estimasi</span>
                   <span className="text-lg font-extrabold text-slate-900">
