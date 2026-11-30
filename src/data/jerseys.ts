@@ -17,25 +17,25 @@ export const JERSEYS: JerseyItem[] = [
   { id: 310201, league: "Liga Arab Saudi (Saudi Pro League)", club: "Al Nassr", name: "Al Nassr Home", price: 100 },
 
   // Liga Argentina (2)
-  { id: 210101, league: "Liga Argentina", club: "Boca Juniors", name: "Boca Home", price: 105 },
-  { id: 210102, league: "Liga Argentina", club: "Boca Juniors", name: "Boca Away", price: 105 },
+  { id: 210101, league: "Liga Argentina", club: "Boca Juniors", name: "Boca Home", price: 105, image: "/jerseys/210101.webp", },
+  { id: 210102, league: "Liga Argentina", club: "Boca Juniors", name: "Boca Away", price: 105, image: "/jerseys/210102.webp", },
 
   // Liga Belanda (Eredivisie) (3)
-  { id: 140101, league: "Liga Belanda (Eredivisie)", club: "Ajax", name: "Ajax Home", price: 100 },
-  { id: 140102, league: "Liga Belanda (Eredivisie)", club: "Ajax", name: "Ajax Away", price: 100 },
-  { id: 140103, league: "Liga Belanda (Eredivisie)", club: "Ajax", name: "Ajax 3rd", price: 100 },
+  { id: 140101, league: "Liga Belanda (Eredivisie)", club: "Ajax", name: "Ajax Home", price: 100, image: "/jerseys/140101.webp", },
+  { id: 140102, league: "Liga Belanda (Eredivisie)", club: "Ajax", name: "Ajax Away", price: 100, image: "/jerseys/140102.webp", },
+  { id: 140103, league: "Liga Belanda (Eredivisie)", club: "Ajax", name: "Ajax 3rd", price: 100, image: "/jerseys/140103.webp", },
 
   // Liga Brasil (Brasileirão Série A) (5)
-  { id: 200101, league: "Liga Brasil (Brasileirão Série A)", club: "Corinthians", name: "Corinthians Home", price: 100 },
+  { id: 200101, league: "Liga Brasil (Brasileirão Série A)", club: "Corinthians", name: "Corinthians Home", price: 100, image: "/jerseys/200101.webp", },
   { id: 200102, league: "Liga Brasil (Brasileirão Série A)", club: "Corinthians", name: "Corinthians Away", price: 100 },
-  { id: 200201, league: "Liga Brasil (Brasileirão Série A)", club: "Santos", name: "Santos Home (polos)", price: 100 },
+  { id: 200201, league: "Liga Brasil (Brasileirão Série A)", club: "Santos", name: "Santos Home (polos)", price: 100, image: "/jerseys/200201.webp", },
   { id: 200211, league: "Liga Brasil (Brasileirão Série A)", club: "Santos", name: "Santos Home (Sponsor)", price: 110 },
-  { id: 200301, league: "Liga Brasil (Brasileirão Série A)", club: "Sao Paulo", name: "Sao Paolo Home", price: 110 },
+  { id: 200301, league: "Liga Brasil (Brasileirão Série A)", club: "Sao Paulo", name: "Sao Paolo Home", price: 110, image: "/jerseys/200301.webp", },
 
   // Liga Indonesia (4)
   { id: 300102, league: "Liga Indonesia", club: "Bali United", name: "Bali Away", price: 110 },
   { id: 300103, league: "Liga Indonesia", club: "Bali United", name: "Bali 3rd", price: 110 },
-  { id: 300201, league: "Liga Indonesia", club: "Persija", name: "Persija Home", price: 105 },
+  { id: 300201, league: "Liga Indonesia", club: "Persija", name: "Persija Home", price: 105, image: "/jerseys/300201.webp",  },
   { id: 300202, league: "Liga Indonesia", club: "Persija", name: "Persija Away", price: 105 },
 
   // Liga Inggris (Premier League) (36)
