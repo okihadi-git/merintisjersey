@@ -4,6 +4,7 @@ export interface JerseyItem {
   club: string;
   name: string;
   price: number; // dalam satuan ribu (misal: 100 = Rp 100.000)
+  image?: string;
 }
 
 export const JERSEYS: JerseyItem[] = [
