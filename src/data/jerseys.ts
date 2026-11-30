@@ -12,7 +12,6 @@ export const JERSEYS: JerseyItem[] = [
   { id: 500102, league: "Liga Amerika Serikat (MLS)", club: "Inter Miami", name: "Miami Away", price: 105 },
   { id: 500103, league: "Liga Amerika Serikat (MLS)", club: "Inter Miami", name: "Miami 3rd", price: 100 },
 
-
   // Liga Arab Saudi (Saudi Pro League) (2)
   { id: 310101, league: "Liga Arab Saudi (Saudi Pro League)", club: "Al Hilal", name: "Al Hilal Home", price: 105 },
   { id: 310201, league: "Liga Arab Saudi (Saudi Pro League)", club: "Al Nassr", name: "Al Nassr Home", price: 100 },
@@ -21,13 +20,11 @@ export const JERSEYS: JerseyItem[] = [
   { id: 210101, league: "Liga Argentina", club: "Boca Juniors", name: "Boca Home", price: 105 },
   { id: 210102, league: "Liga Argentina", club: "Boca Juniors", name: "Boca Away", price: 105 },
 
-
   // Liga Belanda (Eredivisie) (3)
   { id: 140101, league: "Liga Belanda (Eredivisie)", club: "Ajax", name: "Ajax Home", price: 100 },
   { id: 140102, league: "Liga Belanda (Eredivisie)", club: "Ajax", name: "Ajax Away", price: 100 },
   { id: 140103, league: "Liga Belanda (Eredivisie)", club: "Ajax", name: "Ajax 3rd", price: 100 },
-  
-  
+
   // Liga Brasil (Brasileirão Série A) (5)
   { id: 200101, league: "Liga Brasil (Brasileirão Série A)", club: "Corinthians", name: "Corinthians Home", price: 100 },
   { id: 200102, league: "Liga Brasil (Brasileirão Série A)", club: "Corinthians", name: "Corinthians Away", price: 100 },
@@ -41,7 +38,7 @@ export const JERSEYS: JerseyItem[] = [
   { id: 300201, league: "Liga Indonesia", club: "Persija", name: "Persija Home", price: 105 },
   { id: 300202, league: "Liga Indonesia", club: "Persija", name: "Persija Away", price: 105 },
 
-  // Liga Inggris (Premier League) (41)
+  // Liga Inggris (Premier League) (36)
   { id: 100101, league: "Liga Inggris (Premier League)", club: "Arsenal", name: "Arsenal Home", price: 95 },
   { id: 100102, league: "Liga Inggris (Premier League)", club: "Arsenal", name: "Arsenal Away", price: 100 },
   { id: 100103, league: "Liga Inggris (Premier League)", club: "Arsenal", name: "Arsenal 3rd", price: 100 },
@@ -65,10 +62,10 @@ export const JERSEYS: JerseyItem[] = [
   { id: 101201, league: "Liga Inggris (Premier League)", club: "Manchester City", name: "City Home", price: 95 },
   { id: 101202, league: "Liga Inggris (Premier League)", club: "Manchester City", name: "City Away", price: 95 },
   { id: 101203, league: "Liga Inggris (Premier League)", club: "Manchester City", name: "City 3rd", price: 100 },
-  { id: 101204, league: "Liga Inggris (Premier League)", club: "Manchester City", name: "City 4th", price: 100 },  
+  { id: 101204, league: "Liga Inggris (Premier League)", club: "Manchester City", name: "City 4th", price: 100 },
   { id: 101301, league: "Liga Inggris (Premier League)", club: "Manchester United", name: "MU Home", price: 95 },
   { id: 101302, league: "Liga Inggris (Premier League)", club: "Manchester United", name: "MU Away", price: 85 },
-  { id: 101303, league: "Liga Inggris (Premier League)", club: "Manchester United", name: "MU 3rd", price: 90 },  
+  { id: 101303, league: "Liga Inggris (Premier League)", club: "Manchester United", name: "MU 3rd", price: 90 },
   { id: 101311, league: "Liga Inggris (Premier League)", club: "Manchester United", name: "MU GK Pink", price: 100 },
   { id: 101312, league: "Liga Inggris (Premier League)", club: "Manchester United", name: "MU GK Yellow", price: 100 },
   { id: 101313, league: "Liga Inggris (Premier League)", club: "Manchester United", name: "MU GK Hitam", price: 100 },
@@ -79,7 +76,7 @@ export const JERSEYS: JerseyItem[] = [
   { id: 101601, league: "Liga Inggris (Premier League)", club: "West Ham", name: "West Ham Home", price: 100 },
   { id: 101701, league: "Liga Inggris (Premier League)", club: "Wolves", name: "Wolves Away", price: 100 },
 
-  // Liga Italia (Serie A) (31)
+  // Liga Italia (Serie A) (27)
   { id: 110101, league: "Liga Italia (Serie A)", club: "AC Milan", name: "Milan Home", price: 95 },
   { id: 110102, league: "Liga Italia (Serie A)", club: "AC Milan", name: "Milan Away", price: 95 },
   { id: 110103, league: "Liga Italia (Serie A)", club: "AC Milan", name: "Milan 3rd", price: 95 },
@@ -130,8 +127,8 @@ export const JERSEYS: JerseyItem[] = [
   { id: 150302, league: "Liga Prancis (Ligue 1)", club: "Marseille", name: "Marseille Away", price: 100 },
   { id: 150401, league: "Liga Prancis (Ligue 1)", club: "PSG", name: "PSG Home", price: 95 },
   { id: 150402, league: "Liga Prancis (Ligue 1)", club: "PSG", name: "PSG Away", price: 95 },
-  
-  // Liga Spanyol (La Liga) (18)
+
+  // Liga Spanyol (La Liga) (17)
   { id: 120101, league: "Liga Spanyol (La Liga)", club: "Athletic Bilbao", name: "Bilbao Home", price: 105 },
   { id: 120201, league: "Liga Spanyol (La Liga)", club: "Atletico Madrid", name: "ATM Home", price: 100 },
   { id: 120202, league: "Liga Spanyol (La Liga)", club: "Atletico Madrid", name: "ATM Away", price: 100 },
@@ -153,7 +150,7 @@ export const JERSEYS: JerseyItem[] = [
   // Liga Ukraina (1)
   { id: 170101, league: "Liga Ukraina", club: "Shakhtar Donetsk", name: "Shakhtar Home", price: 100 },
 
-  // Retro (1)
+  // Retro (2)
   { id: 800101, league: "Liga Inggris (Premier League)", club: "Manchester United", name: "MU Treble", price: 165 },
   { id: 800106, league: "Liga Inggris (Premier League)", club: "Manchester United", name: "MU Treble LS", price: 190 },
 ];
