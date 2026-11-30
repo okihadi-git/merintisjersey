@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Katalog Jersey Grade Ori",
+  title: "Fans Version Football Kit",
   description: "Daftar harga dan katalog jersey lengkap per liga dan klub",
 };
 
