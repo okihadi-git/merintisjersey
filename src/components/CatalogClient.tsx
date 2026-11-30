@@ -106,7 +106,7 @@ export default function CatalogClient() {
         )}`
     );
     const message = [
-      "Halo kak, saya mau order jersey berikut:",
+      "Halo kak, saya mau order jersey dari Sukses sport.com:",
       "",
       ...lines,
       "",
@@ -121,25 +121,32 @@ export default function CatalogClient() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50 text-slate-900">
+    <div className="min-h-screen bg-[#06080d] text-slate-100">
       {/* Header */}
-      <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
-          <div>
-            <h1 className="text-xl font-bold tracking-tight text-slate-900">
-              Katalog Jersey Grade Ori
-            </h1>
-            <p className="text-xs text-slate-500">
-              {filteredJerseys.length} dari {JERSEYS.length} item tersedia
-            </p>
+      <header className="sticky top-0 z-30 border-b border-blue-950/80 bg-[#050505]/95 backdrop-blur">
+        <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5">
+          <div className="flex items-center gap-3">
+            <img
+              src="/logo-sukses-sport.png"
+              alt="Sukses sport.com"
+              className="h-11 w-auto object-contain sm:h-12"
+            />
+            <div>
+              <p className="text-[11px] font-semibold uppercase tracking-wider text-[#9BE526]">
+                Katalog Jersey
+              </p>
+              <p className="text-xs text-slate-400">
+                {filteredJerseys.length} dari {JERSEYS.length} item tersedia
+              </p>
+            </div>
           </div>
 
           <button
             onClick={() => setIsCartOpen(true)}
-            className="relative inline-flex items-center gap-2 rounded-xl bg-emerald-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-emerald-700"
+            className="relative inline-flex items-center gap-2 rounded-xl bg-[#9BE526] px-4 py-2.5 text-sm font-bold text-[#050505] shadow-sm transition hover:bg-[#aeeF3d]"
           >
             <span>Keranjang</span>
-            <span className="rounded-full bg-white px-2 py-0.5 text-xs font-bold text-emerald-700">
+            <span className="rounded-full bg-[#0A2E73] px-2 py-0.5 text-xs font-bold text-[#9BE526]">
               {totalItems}
             </span>
           </button>
@@ -153,13 +160,13 @@ export default function CatalogClient() {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Cari klub atau jersey (mis. MU, Como, Barca)..."
-              className="rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-sm outline-none focus:border-emerald-600 focus:ring-2 focus:ring-emerald-100 sm:col-span-2"
+              className="rounded-xl border border-[#14377a] bg-[#0e131f] px-3.5 py-2 text-sm text-white placeholder-slate-400 outline-none focus:border-[#9BE526] focus:ring-2 focus:ring-[#9BE526]/20 sm:col-span-2"
             />
 
             <select
               value={priceFilter}
               onChange={(e) => setPriceFilter(e.target.value)}
-              className="rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-emerald-600"
+              className="rounded-xl border border-[#14377a] bg-[#0e131f] px-3 py-2 text-sm text-slate-100 outline-none focus:border-[#9BE526]"
             >
               <option value="all">Semua Harga</option>
               <option value="under-100">Di bawah Rp 100.000</option>
@@ -170,7 +177,7 @@ export default function CatalogClient() {
             <select
               value={sortBy}
               onChange={(e) => setSortBy(e.target.value as "default" | "price-asc" | "price-desc")}
-              className="rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-emerald-600"
+              className="rounded-xl border border-[#14377a] bg-[#0e131f] px-3 py-2 text-sm text-slate-100 outline-none focus:border-[#9BE526]"
             >
               <option value="default">Urutkan: Liga & Klub</option>
               <option value="price-asc">Harga: Terendah - Tertinggi</option>
@@ -186,10 +193,10 @@ export default function CatalogClient() {
                 <button
                   key={lg}
                   onClick={() => setSelectedLeague(lg)}
-                  className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-medium transition ${
+                  className={`shrink-0 rounded-full px-3.5 py-1.5 text-xs font-semibold transition ${
                     active
-                      ? "bg-slate-900 text-white"
-                      : "bg-slate-200/70 text-slate-700 hover:bg-slate-200"
+                      ? "bg-[#9BE526] text-[#050505]"
+                      : "border border-[#14377a]/70 bg-[#0d1424] text-slate-300 hover:border-[#9BE526]/60 hover:text-white"
                   }`}
                 >
                   {lg}
@@ -203,8 +210,8 @@ export default function CatalogClient() {
       {/* Main Catalog */}
       <main className="mx-auto max-w-6xl px-4 py-6">
         {groupedByLeague.length === 0 ? (
-          <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-12 text-center">
-            <p className="text-sm font-medium text-slate-600">
+          <div className="rounded-2xl border border-dashed border-[#14377a] bg-[#0c101b] p-12 text-center">
+            <p className="text-sm font-medium text-slate-400">
               Jersey tidak ditemukan. Coba ubah kata kunci atau filter liga.
             </p>
           </div>
@@ -212,11 +219,11 @@ export default function CatalogClient() {
           <div className="space-y-8">
             {groupedByLeague.map(([leagueName, items]) => (
               <section key={leagueName}>
-                <div className="mb-3 flex items-center justify-between border-b border-slate-200 pb-2">
-                  <h2 className="text-base font-bold text-slate-800">
+                <div className="mb-3 flex items-center justify-between border-b border-[#14377a] pb-2">
+                  <h2 className="text-base font-bold text-white">
                     {leagueName}
                   </h2>
-                  <span className="rounded-md bg-slate-200 px-2 py-0.5 text-xs font-semibold text-slate-700">
+                  <span className="rounded-md bg-[#0A2E73] px-2.5 py-0.5 text-xs font-semibold text-[#9BE526]">
                     {items.length} item
                   </span>
                 </div>
@@ -227,23 +234,23 @@ export default function CatalogClient() {
                     return (
                       <div
                         key={item.id}
-                        className="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-4 shadow-sm transition hover:border-slate-300 hover:shadow"
+                        className="flex flex-col justify-between rounded-2xl border border-[#122a5c] bg-[#0c101b] p-4 shadow-sm transition hover:border-[#9BE526]/70"
                       >
                         <div>
-                          <span className="inline-block rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600">
+                          <span className="inline-block rounded-md bg-[#0A2E73]/80 px-2 py-0.5 text-[11px] font-semibold text-blue-200">
                             {item.club}
                           </span>
-                          <h3 className="mt-1.5 text-base font-bold text-slate-900">
+                          <h3 className="mt-1.5 text-base font-bold text-white">
                             {item.name}
                           </h3>
-                          <p className="mt-1 text-lg font-extrabold text-emerald-600">
+                          <p className="mt-1 text-lg font-extrabold text-[#9BE526]">
                             {formatRupiah(item.price)}
                           </p>
                         </div>
 
                         <div className="mt-4 space-y-2.5">
                           <div className="flex items-center gap-1.5">
-                            <span className="text-xs text-slate-500">Size:</span>
+                            <span className="text-xs text-slate-400">Size:</span>
                             {SIZES.map((sz) => (
                               <button
                                 key={sz}
@@ -254,10 +261,10 @@ export default function CatalogClient() {
                                     [item.id]: sz,
                                   }))
                                 }
-                                className={`h-7 w-7 rounded-lg text-xs font-semibold transition ${
+                                className={`h-7 w-7 rounded-lg text-xs font-bold transition ${
                                   currentSize === sz
-                                    ? "bg-slate-900 text-white"
-                                    : "border border-slate-200 bg-slate-50 text-slate-700 hover:bg-slate-100"
+                                    ? "bg-[#0A2E73] text-[#9BE526] ring-1 ring-[#9BE526]"
+                                    : "border border-[#14377a]/70 bg-[#080b12] text-slate-300 hover:border-[#1e4da8]"
                                 }`}
                               >
                                 {sz}
@@ -268,7 +275,7 @@ export default function CatalogClient() {
                           <button
                             type="button"
                             onClick={() => addToCart(item)}
-                            className="w-full rounded-xl bg-slate-900 py-2 text-xs font-semibold text-white transition hover:bg-slate-800 active:scale-[0.99]"
+                            className="w-full rounded-xl bg-[#9BE526] py-2 text-xs font-bold text-[#050505] transition hover:bg-[#aeeF3d] active:scale-[0.99]"
                           >
                             + Tambah ke Keranjang
                           </button>
@@ -285,15 +292,15 @@ export default function CatalogClient() {
 
       {/* Cart Drawer Modal */}
       {isCartOpen && (
-        <div className="fixed inset-0 z-50 flex justify-end bg-black/40 backdrop-blur-xs">
-          <div className="flex h-full w-full max-w-md flex-col bg-white shadow-2xl">
-            <div className="flex items-center justify-between border-b border-slate-200 px-5 py-4">
-              <h2 className="text-base font-bold">
+        <div className="fixed inset-0 z-50 flex justify-end bg-black/70 backdrop-blur-xs">
+          <div className="flex h-full w-full max-w-md flex-col border-l border-[#14377a] bg-[#0a0e18] text-slate-100 shadow-2xl">
+            <div className="flex items-center justify-between border-b border-[#14377a] px-5 py-4">
+              <h2 className="text-base font-bold text-white">
                 Keranjang Belanja ({totalItems} pcs)
               </h2>
               <button
                 onClick={() => setIsCartOpen(false)}
-                className="rounded-lg px-2.5 py-1 text-sm font-medium text-slate-500 hover:bg-slate-100"
+                className="rounded-lg px-2.5 py-1 text-sm font-medium text-slate-400 hover:bg-[#141c2f] hover:text-white"
               >
                 Tutup
               </button>
@@ -301,7 +308,7 @@ export default function CatalogClient() {
 
             <div className="flex-1 overflow-y-auto p-5">
               {cart.length === 0 ? (
-                <p className="py-16 text-center text-sm text-slate-500">
+                <p className="py-16 text-center text-sm text-slate-400">
                   Belum ada jersey di keranjang.
                 </p>
               ) : (
@@ -309,30 +316,33 @@ export default function CatalogClient() {
                   {cart.map((c) => (
                     <div
                       key={`${c.jersey.id}-${c.size}`}
-                      className="flex items-center justify-between rounded-xl border border-slate-200 p-3"
+                      className="flex items-center justify-between rounded-xl border border-[#122a5c] bg-[#0f1524] p-3"
                     >
                       <div>
-                        <p className="text-sm font-bold text-slate-900">
+                        <p className="text-sm font-bold text-white">
                           {c.jersey.name}
                         </p>
-                        <p className="text-xs text-slate-500">
-                          Size {c.size} • {formatRupiah(c.jersey.price)}
+                        <p className="text-xs text-slate-400">
+                          Size {c.size} •{" "}
+                          <span className="font-semibold text-[#9BE526]">
+                            {formatRupiah(c.jersey.price)}
+                          </span>
                         </p>
                       </div>
 
                       <div className="flex items-center gap-2">
                         <button
                           onClick={() => updateQty(c.jersey.id, c.size, -1)}
-                          className="h-7 w-7 rounded-lg border border-slate-300 text-sm font-bold hover:bg-slate-100"
+                          className="h-7 w-7 rounded-lg border border-[#14377a] bg-[#090d16] text-sm font-bold text-white hover:border-[#9BE526]"
                         >
                           -
                         </button>
-                        <span className="w-5 text-center text-sm font-semibold">
+                        <span className="w-5 text-center text-sm font-semibold text-white">
                           {c.qty}
                         </span>
                         <button
                           onClick={() => updateQty(c.jersey.id, c.size, 1)}
-                          className="h-7 w-7 rounded-lg border border-slate-300 text-sm font-bold hover:bg-slate-100"
+                          className="h-7 w-7 rounded-lg border border-[#14377a] bg-[#090d16] text-sm font-bold text-white hover:border-[#9BE526]"
                         >
                           +
                         </button>
@@ -344,16 +354,16 @@ export default function CatalogClient() {
             </div>
 
             {cart.length > 0 && (
-              <div className="space-y-3 border-t border-slate-200 bg-slate-50 p-5">
+              <div className="space-y-3 border-t border-[#14377a] bg-[#060911] p-5">
                 <div className="flex items-center justify-between text-sm">
-                  <span className="text-slate-600">Total Estimasi</span>
-                  <span className="text-lg font-extrabold text-slate-900">
+                  <span className="text-slate-400">Total Estimasi</span>
+                  <span className="text-lg font-extrabold text-[#9BE526]">
                     {formatRupiah(totalPrice)}
                   </span>
                 </div>
                 <button
                   onClick={handleCheckoutWhatsApp}
-                  className="w-full rounded-xl bg-emerald-600 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-emerald-700"
+                  className="w-full rounded-xl bg-[#9BE526] py-3 text-sm font-bold text-[#050505] shadow-sm transition hover:bg-[#aeeF3d]"
                 >
                   Pesan Sekarang via WhatsApp
                 </button>
