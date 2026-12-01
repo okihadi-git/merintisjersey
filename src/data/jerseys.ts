@@ -70,7 +70,7 @@ export const JERSEYS: JerseyItem[] = [
   { id: 101401, league: "Liga Inggris (Premier League)", club: "Newcastle", name: "Newcastle Home", price: 100, image: "/jerseys/101401.webp" },
   { id: 101402, league: "Liga Inggris (Premier League)", club: "Newcastle", name: "Newcastle Away", price: 100, image: "/jerseys/101402.webp" },
   { id: 101501, league: "Liga Inggris (Premier League)", club: "Tottenham", name: "Spurs Home", price: 100, image: "/jerseys/101501.webp" },
-  { id: 101502, league: "Liga Inggris (Premier League)", club: "Tottenham", name: "Spurs Away", price: 90, image: "/jerseys/101502.webp" },
+  { id: 101503, league: "Liga Inggris (Premier League)", club: "Tottenham", name: "Spurs 3rd", price: 90, image: "/jerseys/101503.webp" },
 
   // Liga Italia (Serie A) (27)
   { id: 110101, league: "Liga Italia (Serie A)", club: "AC Milan", name: "Milan Home", price: 95, image: "/jerseys/110101.webp" },
