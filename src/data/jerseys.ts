@@ -43,7 +43,6 @@ export const JERSEYS: JerseyItem[] = [
   { id: 100101, league: "Liga Inggris (Premier League)", club: "Arsenal", name: "Arsenal Home", price: 95, image: "/jerseys/100101.webp" },
   { id: 100102, league: "Liga Inggris (Premier League)", club: "Arsenal", name: "Arsenal Away", price: 100, image: "/jerseys/100102.webp" },
   { id: 100103, league: "Liga Inggris (Premier League)", club: "Arsenal", name: "Arsenal 3rd", price: 100, image: "/jerseys/100103.webp" },
-  { id: 100110, league: "Liga Inggris (Premier League)", club: "Arsenal", name: "Arsenal GK", price: 100, image: "/jerseys/100110.webp" },
   { id: 100201, league: "Liga Inggris (Premier League)", club: "Aston Villa", name: "Aston Villa Home (polos)", price: 95, image: "/jerseys/100201.webp" },
   { id: 100221, league: "Liga Inggris (Premier League)", club: "Aston Villa", name: "Aston Villa Home (Sponsor)", price: 105, image: "/jerseys/100221.webp" },
   { id: 100301, league: "Liga Inggris (Premier League)", club: "Bournemouth", name: "Bournemouth Home", price: 100, image: "/jerseys/100301.webp" },
@@ -51,9 +50,7 @@ export const JERSEYS: JerseyItem[] = [
   { id: 100501, league: "Liga Inggris (Premier League)", club: "Chelsea", name: "Chelsea Home", price: 95, image: "/jerseys/100501.webp" },
   { id: 100502, league: "Liga Inggris (Premier League)", club: "Chelsea", name: "Chelsea Away", price: 100, image: "/jerseys/100502.webp" },
   { id: 100503, league: "Liga Inggris (Premier League)", club: "Chelsea", name: "Chelsea 3rb", price: 100, image: "/jerseys/100503.webp" },
-  { id: 100602, league: "Liga Inggris (Premier League)", club: "Crystal Palace", name: "Crystal Palace Away", price: 95, image: "/jerseys/100602.webp" },
   { id: 100701, league: "Liga Inggris (Premier League)", club: "Everton", name: "Everton Home", price: 100, image: "/jerseys/100701.webp" },
-  { id: 100801, league: "Liga Inggris (Premier League)", club: "Hull City", name: "Hull City Home", price: 100, image: "/jerseys/100801.webp" },
   { id: 100901, league: "Liga Inggris (Premier League)", club: "Ipswich Town", name: "Ipswich Town Home", price: 100, image: "/jerseys/100901.webp" },
   { id: 101001, league: "Liga Inggris (Premier League)", club: "Leeds United", name: "Leeds United Home", price: 100, image: "/jerseys/101001.webp" },
   { id: 101002, league: "Liga Inggris (Premier League)", club: "Leeds United", name: "Leeds United Away", price: 115, image: "/jerseys/101002.webp" },
@@ -74,10 +71,6 @@ export const JERSEYS: JerseyItem[] = [
   { id: 101402, league: "Liga Inggris (Premier League)", club: "Newcastle", name: "Newcastle Away", price: 100, image: "/jerseys/101402.webp" },
   { id: 101501, league: "Liga Inggris (Premier League)", club: "Tottenham", name: "Spurs Home", price: 100, image: "/jerseys/101501.webp" },
   { id: 101502, league: "Liga Inggris (Premier League)", club: "Tottenham", name: "Spurs Away", price: 90, image: "/jerseys/101502.webp" },
-  { id: 101601, league: "Liga Inggris (Premier League)", club: "West Ham", name: "West Ham Home", price: 100, image: "/jerseys/101601.webp" },
-  { id: 101701, league: "Liga Inggris (Premier League)", club: "Wolves", name: "Wolves Away", price: 100, image: "/jerseys/101701.webp" },
-  { id: 800101, league: "Liga Inggris (Premier League)", club: "Manchester United", name: "MU Treble", price: 165, image: "/jerseys/800101.webp" },
-  { id: 800106, league: "Liga Inggris (Premier League)", club: "Manchester United", name: "MU Treble LS", price: 190, image: "/jerseys/800106.webp" },
 
   // Liga Italia (Serie A) (27)
   { id: 110101, league: "Liga Italia (Serie A)", club: "AC Milan", name: "Milan Home", price: 95, image: "/jerseys/110101.webp" },
@@ -152,4 +145,8 @@ export const JERSEYS: JerseyItem[] = [
 
   // Liga Ukraina (1)
   { id: 170101, league: "Liga Ukraina", club: "Shakhtar Donetsk", name: "Shakhtar Home", price: 100, image: "/jerseys/170101.webp" },
+
+   // Retro (2)
+  { id: 800101, league: "Liga Inggris (Premier League)", club: "Manchester United", name: "MU Treble", price: 165, image: "/jerseys/800101.webp" },
+  { id: 800106, league: "Liga Inggris (Premier League)", club: "Manchester United", name: "MU Treble LS", price: 190, image: "/jerseys/800106.webp" },
 ];
