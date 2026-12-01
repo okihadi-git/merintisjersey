@@ -91,13 +91,14 @@ export const JERSEYS: JerseyItem[] = [
   { id: 110802, league: "Liga Italia (Serie A)", club: "Juventus", name: "Juve Away", price: 95, image: "/jerseys/110802.webp" },
   { id: 110803, league: "Liga Italia (Serie A)", club: "Juventus", name: "Juve 3rd", price: 95, image: "/jerseys/110803.webp" },
   { id: 110901, league: "Liga Italia (Serie A)", club: "Lazio", name: "Lazio Home", price: 100, image: "/jerseys/110901.webp" },
-  { id: 111001, league: "Liga Italia (Serie A)", club: "Lecce", name: "Lecce Home", price: 115, image: "/jerseys/111001.webp" },
+  { id: 111001, league: "Liga Italia (Serie A)", club: "Lecce", name: "Lecce Home", price: 110, image: "/jerseys/111001.webp" },
   { id: 111101, league: "Liga Italia (Serie A)", club: "Napoli", name: "Napoli Home", price: 105, image: "/jerseys/111101.webp" },
   { id: 111102, league: "Liga Italia (Serie A)", club: "Napoli", name: "Napoli Away", price: 105, image: "/jerseys/111102.webp" },
   { id: 111201, league: "Liga Italia (Serie A)", club: "Parma", name: "Parma Home", price: 105, image: "/jerseys/111201.webp" },
   { id: 111202, league: "Liga Italia (Serie A)", club: "Parma", name: "Parma Away", price: 105, image: "/jerseys/111202.webp" },
   { id: 111301, league: "Liga Italia (Serie A)", club: "Torino", name: "Torino Home", price: 115, image: "/jerseys/111301.webp" },
-  { id: 111401, league: "Liga Italia (Serie A)", club: "Udinese", name: "Udinese Home", price: 110, image: "/jerseys/111401.webp" },
+  { id: 111401, league: "Liga Italia (Serie A)", club: "Udinese", name: "Udinese Home", price: 115, image: "/jerseys/111401.webp" },
+  { id: 111501, league: "Liga Italia (Serie A)", club: "Venezia", name: "Venezia Away", price: 100, image: "/jerseys/111501.webp" },
   { id: 111502, league: "Liga Italia (Serie A)", club: "Venezia", name: "Venezia Away", price: 100, image: "/jerseys/111502.webp" },
 
   // Liga Jepang (J1 League) (1)
@@ -112,8 +113,11 @@ export const JERSEYS: JerseyItem[] = [
   { id: 130301, league: "Liga Jerman (Bundesliga)", club: "Eintracht Frankfurt", name: "Frankfurt Home", price: 95, image: "/jerseys/130301.webp" },
   { id: 130401, league: "Liga Jerman (Bundesliga)", club: "Wolfsburg", name: "Wolfsburg Home", price: 95, image: "/jerseys/130401.webp" },
 
-  // Liga Portugal (Liga Portugal) (1)
+  // Liga Portugal (Liga Portugal) (4)
+  { id: 160101, league: "Liga Portugal (Liga Portugal)", club: "FC Porto", name: "Porto Home", price: 105, image: "/jerseys/160101.webp" },
   { id: 160102, league: "Liga Portugal (Liga Portugal)", club: "FC Porto", name: "Porto Away", price: 100, image: "/jerseys/160102.webp" },
+  { id: 160201, league: "Liga Portugal (Liga Portugal)", club: "Sporting Club", name: "Sporting Home", price: 110, image: "/jerseys/160201.webp" },
+  { id: 160302, league: "Liga Portugal (Liga Portugal)", club: "Benfica", name: "Benfica Away", price: 95, image: "/jerseys/160302.webp" },
 
   // Liga Prancis (Ligue 1) (6)
   { id: 150101, league: "Liga Prancis (Ligue 1)", club: "AS Monaco", name: "AS Monaco Home", price: 100, image: "/jerseys/150101.webp" },
@@ -122,6 +126,7 @@ export const JERSEYS: JerseyItem[] = [
   { id: 150302, league: "Liga Prancis (Ligue 1)", club: "Marseille", name: "Marseille Away", price: 100, image: "/jerseys/150302.webp" },
   { id: 150401, league: "Liga Prancis (Ligue 1)", club: "PSG", name: "PSG Home", price: 95, image: "/jerseys/150401.webp" },
   { id: 150402, league: "Liga Prancis (Ligue 1)", club: "PSG", name: "PSG Away", price: 95, image: "/jerseys/150402.webp" },
+  { id: 150501, league: "Liga Prancis (Ligue 1)", club: "Paris FC", name: "Paris FC Home", price: 100, image: "/jerseys/150501.webp" },
 
   // Liga Spanyol (La Liga) (17)
   { id: 120101, league: "Liga Spanyol (La Liga)", club: "Athletic Bilbao", name: "Bilbao Home", price: 105, image: "/jerseys/120101.webp" },
