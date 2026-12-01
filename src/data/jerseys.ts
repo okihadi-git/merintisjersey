@@ -8,15 +8,6 @@ export interface JerseyItem {
 }
 
 export const JERSEYS: JerseyItem[] = [
-  // Liga Amerika Serikat (MLS) (3)
-  { id: 500101, league: "Liga Amerika Serikat (MLS)", club: "Inter Miami", name: "Miami Home", price: 95, image: "/jerseys/500101.webp" },
-  { id: 500102, league: "Liga Amerika Serikat (MLS)", club: "Inter Miami", name: "Miami Away", price: 105, image: "/jerseys/500102.webp" },
-  { id: 500103, league: "Liga Amerika Serikat (MLS)", club: "Inter Miami", name: "Miami 3rd", price: 100, image: "/jerseys/500103.webp" },
-
-  // Liga Arab Saudi (Saudi Pro League) (2)
-  { id: 310101, league: "Liga Arab Saudi (Saudi Pro League)", club: "Al Hilal", name: "Al Hilal Home", price: 105, image: "/jerseys/310101.webp" },
-  { id: 310201, league: "Liga Arab Saudi (Saudi Pro League)", club: "Al Nassr", name: "Al Nassr Home", price: 100, image: "/jerseys/310201.webp" },
-
   // Liga Argentina (2)
   { id: 210101, league: "Liga Argentina", club: "Boca Juniors", name: "Boca Home", price: 105, image: "/jerseys/210101.webp" },
   { id: 210102, league: "Liga Argentina", club: "Boca Juniors", name: "Boca Away", price: 105, image: "/jerseys/210102.webp" },
@@ -101,9 +92,6 @@ export const JERSEYS: JerseyItem[] = [
   { id: 111501, league: "Liga Italia (Serie A)", club: "Venezia", name: "Venezia Home", price: 100, image: "/jerseys/111501.webp" },
   { id: 111502, league: "Liga Italia (Serie A)", club: "Venezia", name: "Venezia Away", price: 100, image: "/jerseys/111502.webp" },
 
-  // Liga Jepang (J1 League) (1)
-  { id: 320101, league: "Liga Jepang (J1 League)", club: "Yokohama F. Marinos", name: "Yokohama Home", price: 100, image: "/jerseys/320101.webp" },
-
   // Liga Jerman (Bundesliga) (7)
   { id: 130101, league: "Liga Jerman (Bundesliga)", club: "Bayern Munich", name: "Muenchen Home", price: 95, image: "/jerseys/130101.webp" },
   { id: 130102, league: "Liga Jerman (Bundesliga)", club: "Bayern Munich", name: "Muenchen Away", price: 100, image: "/jerseys/130102.webp" },
@@ -145,9 +133,6 @@ export const JERSEYS: JerseyItem[] = [
   { id: 120802, league: "Liga Spanyol (La Liga)", club: "Real Madrid", name: "Madrid Away", price: 105, image: "/jerseys/120802.webp" },
   { id: 120803, league: "Liga Spanyol (La Liga)", club: "Real Madrid", name: "Madrid 3rd", price: 105, image: "/jerseys/120803.webp" },
   { id: 120901, league: "Liga Spanyol (La Liga)", club: "Valencia", name: "Valencia Home", price: 100, image: "/jerseys/120901.webp" },
-
-  // Liga Ukraina (1)
-  { id: 170101, league: "Liga Ukraina", club: "Shakhtar Donetsk", name: "Shakhtar Home", price: 100, image: "/jerseys/170101.webp" },
 
    // Retro (2)
   { id: 800101, league: "Retro", club: "Manchester United", name: "MU Treble", price: 165, image: "/jerseys/800101.webp" },
