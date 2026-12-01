@@ -98,7 +98,7 @@ export const JERSEYS: JerseyItem[] = [
   { id: 111202, league: "Liga Italia (Serie A)", club: "Parma", name: "Parma Away", price: 105, image: "/jerseys/111202.webp" },
   { id: 111302, league: "Liga Italia (Serie A)", club: "Torino", name: "Torino Away", price: 115, image: "/jerseys/111302.webp" },
   { id: 111401, league: "Liga Italia (Serie A)", club: "Udinese", name: "Udinese Home", price: 115, image: "/jerseys/111401.webp" },
-  { id: 111501, league: "Liga Italia (Serie A)", club: "Venezia", name: "Venezia Away", price: 100, image: "/jerseys/111501.webp" },
+  { id: 111501, league: "Liga Italia (Serie A)", club: "Venezia", name: "Venezia Home", price: 100, image: "/jerseys/111501.webp" },
   { id: 111502, league: "Liga Italia (Serie A)", club: "Venezia", name: "Venezia Away", price: 100, image: "/jerseys/111502.webp" },
 
   // Liga Jepang (J1 League) (1)
@@ -150,6 +150,6 @@ export const JERSEYS: JerseyItem[] = [
   { id: 170101, league: "Liga Ukraina", club: "Shakhtar Donetsk", name: "Shakhtar Home", price: 100, image: "/jerseys/170101.webp" },
 
    // Retro (2)
-  { id: 800101, league: "Liga Inggris (Premier League)", club: "Manchester United", name: "MU Treble", price: 165, image: "/jerseys/800101.webp" },
-  { id: 800106, league: "Liga Inggris (Premier League)", club: "Manchester United", name: "MU Treble LS", price: 190, image: "/jerseys/800106.webp" },
+  { id: 800101, league: "Retro", club: "Manchester United", name: "MU Treble", price: 165, image: "/jerseys/800101.webp" },
+  { id: 800106, league: "Retro", club: "Manchester United", name: "MU Treble LS", price: 190, image: "/jerseys/800106.webp" },
 ];
