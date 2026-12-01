@@ -133,8 +133,4 @@ export const JERSEYS: JerseyItem[] = [
   { id: 120802, league: "Liga Spanyol (La Liga)", club: "Real Madrid", name: "Madrid Away", price: 105, image: "/jerseys/120802.webp" },
   { id: 120803, league: "Liga Spanyol (La Liga)", club: "Real Madrid", name: "Madrid 3rd", price: 105, image: "/jerseys/120803.webp" },
   { id: 120901, league: "Liga Spanyol (La Liga)", club: "Valencia", name: "Valencia Home", price: 100, image: "/jerseys/120901.webp" },
-
-   // Retro (2)
-  { id: 800101, league: "Retro", club: "Manchester United", name: "MU Treble", price: 165, image: "/jerseys/800101.webp" },
-  { id: 800106, league: "Retro", club: "Manchester United", name: "MU Treble LS", price: 190, image: "/jerseys/800106.webp" },
 ];
